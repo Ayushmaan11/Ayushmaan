@@ -1,0 +1,7 @@
+portfolio color palette 
+#3A70E8
+#A19885
+#E0C483
+#7C808B
+#615946
+#1E2636
